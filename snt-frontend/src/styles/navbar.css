@@ -1,0 +1,151 @@
+/* ===========================================
+   NAVBAR BASE (color dinámico desde JS)
+   =========================================== */
+
+.navbar {
+  grid-area: navbar;
+  display: flex;
+  align-items: center;
+
+  /* El color de fondo ahora viene dinámico desde JS según la empresa:
+     style={{ backgroundColor: data.colores.fondo }} */
+
+  padding: 10px 20px;
+  height: 80px;
+  gap: 25px;
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border);
+}
+
+
+/* ===========================================
+   LOGO
+   =========================================== */
+
+.navbar-logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  background-color: var(--color-surface);
+  border-radius: 12px;
+}
+
+
+/* ===========================================
+   INPUTS (Empresa / Periodo)
+   =========================================== */
+
+.navbar-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navbar-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-field label {
+  min-width: 75px;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+
+/* SELECT Empresa */
+.input-select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  min-width: 160px;
+}
+
+.input-select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+
+/* DATEPICKER */
+.input-datepicker {
+  padding: 6px 10px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  min-width: 160px;
+}
+
+.input-datepicker:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+
+/* ===========================================
+   TITULO A LA DERECHA
+   =========================================== */
+
+.navbar-title-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-title {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+
+
+
+/* ===========================================
+   DATEPICKER DARK MODE
+   =========================================== */
+
+.react-datepicker {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.react-datepicker__header {
+  background-color: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.react-datepicker__month-text,
+.react-datepicker__year-text,
+.react-datepicker__day {
+  color: var(--color-text);
+}
+
+.react-datepicker__day:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.react-datepicker__day--selected {
+  background-color: var(--primary);
+  color: white;
+}
+
+.navbar-field label {
+  min-width: 75px;
+  font-size: 0.9rem;
+  font-weight: 700;   /* ← NEGRITA */
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,99 @@
+/* Reseteos globales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo general acorde al tema oscuro */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Inter", Arial, sans-serif;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden; /* evita scroll doble, el scroll va en .content */
+}
+
+/* La app completa debe ocupar toda la pantalla */
+#root {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* H4, H3, H2, H1 con estilos suaves para dashboards */
+h1, h2, h3, h4 {
+  color: var(--color-text);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* Enlaces por si los usas en la navbar */
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+/* Tablas base, todas las apps SNT las usan */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text);
+}
+
+table th, table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+table th {
+  color: var(--color-text-secondary);
+  text-align: left;
+}
+
+/* Botones base */
+button {
+  background-color: var(--primary);
+  color: var(--color-text);
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Inputs base */
+input, select {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+input:focus, select:focus {
+  outline: 1px solid var(--primary);
+}
+
+/* Scroll personalizado SOLO en contenedores */
+.content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.content::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 4px;
+}

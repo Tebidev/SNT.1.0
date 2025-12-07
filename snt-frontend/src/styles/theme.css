@@ -1,0 +1,91 @@
+:root {
+  /* Colores base */
+  --color-bg: #1C2430;
+  --color-bg-secondary: #2A3442;
+  --color-surface: #1E2633;
+  --color-border: #3C4654;
+
+  /* Tipografía */
+  --color-text: #FFFFFF;
+  --color-text-secondary: #AAB4C2;
+  --color-text-disabled: #77808E;
+
+  /* Acciones */
+  --primary: #4A90E2;
+  --primary-hover: #3A7AC1;
+  --secondary: #6BC4A1;
+
+  /* Estados */
+  --success: #4CAF50;
+  --warning: #FFC857;
+  --error: #E85454;
+  --info: #5DA7E6;
+}
+
+
+/* H1: Título principal de página */
+h1 {
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.4rem);
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--color-text);
+}
+
+/* H2: Subtítulos importantes */
+h2 {
+  font-size: clamp(1.5rem, 1.8vw + 0.6rem, 2rem);
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--color-text);
+}
+
+/* H3: Secciones internas */
+h3 {
+  font-size: clamp(1.25rem, 1.4vw + 0.5rem, 1.6rem);
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--color-text-secondary);
+}
+
+/* H4: Etiquetas o títulos chicos */
+h4 {
+  font-size: clamp(1.1rem, 1.2vw + 0.4rem, 1.3rem);
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: var(--color-text-secondary);
+}
+
+
+/* ----------------------------- */
+/*           TEXTOS BASE         */
+/* ----------------------------- */
+
+p, span, li, td, th {
+  font-size: clamp(0.9rem, 0.9vw + 0.35rem, 1rem);
+  color: var(--color-text);
+}
+
+.small-text {
+  font-size: clamp(0.75rem, 0.7vw + 0.3rem, 0.85rem);
+  color: var(--color-text-secondary);
+}
+
+.muted {
+  color: var(--color-text-disabled);
+}
+
+
+/* ----------------------------- */
+/*   PARA DASHBOARDS & KPIS      */
+/* ----------------------------- */
+
+.kpi-number {
+  font-size: clamp(1.8rem, 2.5vw + 0.8rem, 3rem);
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.kpi-label {
+  font-size: clamp(0.85rem, 1vw + 0.3rem, 1rem);
+  color: var(--color-text-secondary);
+}
