@@ -1,0 +1,151 @@
+SOLICITUD,EMPRESA_ID,TIPO_ID,TIPO_SOLICITUD,ESTADO_ID,ESTADO,CAUSA_ID,CAUSA,TIPO_INGRESO,NM_OFICINA,FECHA_SOLICITUD,FECHA_ATENCION,DIAS_DIF,EN_PLAZO,EJECUTIVO
+2001,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-05,2025-11-07,2,SI,Juan Pérez
+2002,6,2,Reclamo,2,Pendiente,102,No Conformidad,TELEFONICA,Oficina Sur,2025-11-05,2025-11-10,5,SI,María García
+2003,6,1,Consulta General,1,Atendido,101,Información,EMAIL,Oficina Norte,2025-11-06,2025-11-12,6,NO,Pedro López
+2004,6,3,Solicitud de Información,1,Atendido,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-06,2025-11-08,2,SI,Carlos Mendez
+2005,6,2,Reclamo,3,En Proceso,101,Información,WEB,Oficina Este,2025-11-07,2025-11-14,7,NO,Ana Torres
+2006,6,1,Consulta General,1,Atendido,102,No Conformidad,PERSONAL,Oficina Oeste,2025-11-07,2025-11-09,2,SI,Roberto Silva
+2007,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Centro,2025-11-08,2025-11-15,7,SI,Lucia Gómez
+2008,6,2,Reclamo,1,Atendido,101,Información,EMAIL,Oficina Sur,2025-11-08,2025-11-10,2,SI,Miguel Rodríguez
+2009,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Norte,2025-11-09,2025-11-16,7,NO,Patricia Martín
+2010,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,WEB,Oficina Centro,2025-11-09,2025-11-11,2,SI,Francisco López
+2011,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Este,2025-11-10,2025-11-17,7,NO,Gloria Hernández
+2012,6,1,Consulta General,1,Atendido,101,Información,TELEFONICA,Oficina Oeste,2025-11-10,2025-11-12,2,SI,Javier Ruiz
+2013,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Centro,2025-11-11,2025-11-18,7,NO,Isabel Sánchez
+2014,6,2,Reclamo,1,Atendido,102,No Conformidad,PERSONAL,Oficina Sur,2025-11-11,2025-11-13,2,SI,Antonio García
+2015,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,WEB,Oficina Norte,2025-11-12,2025-11-19,7,SI,Beatriz López
+2016,6,3,Solicitud de Información,1,Atendido,101,Información,PERSONAL,Oficina Este,2025-11-12,2025-11-14,2,SI,Diego Fernández
+2017,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,TELEFONICA,Oficina Centro,2025-11-13,2025-11-20,7,NO,Elvira Díaz
+2018,6,1,Consulta General,1,Atendido,102,No Conformidad,EMAIL,Oficina Oeste,2025-11-13,2025-11-15,2,SI,Fausto Moreno
+2019,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Sur,2025-11-14,2025-11-21,7,NO,Gabriela Pérez
+2020,6,2,Reclamo,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-14,2025-11-16,2,SI,Héctor Sáez
+2021,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Centro,2025-11-15,2025-11-22,7,NO,Irene Jiménez
+2022,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,TELEFONICA,Oficina Este,2025-11-15,2025-11-17,2,SI,Julio Castillo
+2023,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,EMAIL,Oficina Oeste,2025-11-16,2025-11-23,7,NO,Karina Valdez
+2024,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-16,2025-11-18,2,SI,Leandro Vargas
+2025,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,WEB,Oficina Norte,2025-11-17,2025-11-24,7,NO,Mónica Rojas
+2026,6,2,Reclamo,1,Atendido,102,No Conformidad,PERSONAL,Oficina Centro,2025-11-17,2025-11-19,2,SI,Nicolás Fuentes
+2027,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-18,2025-11-25,7,SI,Olga Navarro
+2028,6,3,Solicitud de Información,1,Atendido,101,Información,EMAIL,Oficina Oeste,2025-11-18,2025-11-20,2,SI,Pablo Mejía
+2029,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-19,2025-11-26,7,NO,Queta Ramírez
+2030,6,1,Consulta General,1,Atendido,102,No Conformidad,WEB,Oficina Norte,2025-11-19,2025-11-21,2,SI,Ricardo Campos
+2031,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-20,2025-11-27,7,NO,Sabrina Acosta
+2032,6,2,Reclamo,1,Atendido,101,Información,TELEFONICA,Oficina Este,2025-11-20,2025-11-22,2,SI,Tomás Riveros
+2033,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Oeste,2025-11-21,2025-11-28,7,NO,Úrsula García
+2034,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,PERSONAL,Oficina Sur,2025-11-21,2025-11-23,2,SI,Valentina Molina
+2035,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,WEB,Oficina Norte,2025-11-22,2025-11-29,7,NO,Waldemar Ortiz
+2036,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-22,2025-11-24,2,SI,Xenia Peralta
+2037,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,TELEFONICA,Oficina Este,2025-11-23,2025-11-30,7,NO,Yolanda Riquelme
+2038,6,2,Reclamo,1,Atendido,102,No Conformidad,EMAIL,Oficina Oeste,2025-11-23,2025-11-25,2,SI,Zacarías Salas
+2039,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Sur,2025-11-24,2025-12-01,7,SI,Adriana Figueroa
+2040,6,3,Solicitud de Información,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-24,2025-11-26,2,SI,Bruno Henríquez
+2041,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Centro,2025-11-25,2025-12-02,7,NO,Catalina Pino
+2042,6,1,Consulta General,1,Atendido,102,No Conformidad,TELEFONICA,Oficina Este,2025-11-25,2025-11-27,2,SI,Damián Torres
+2043,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,EMAIL,Oficina Oeste,2025-11-26,2025-12-03,7,NO,Estela Vargas
+2044,6,2,Reclamo,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-26,2025-11-28,2,SI,Fabricio Silva
+2045,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,WEB,Oficina Norte,2025-11-27,2025-12-04,7,NO,Graciela Reyes
+2046,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,PERSONAL,Oficina Centro,2025-11-27,2025-11-29,2,SI,Hipólito Gómez
+2047,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-28,2025-12-05,7,NO,Inés Delgado
+2048,6,1,Consulta General,1,Atendido,101,Información,EMAIL,Oficina Oeste,2025-11-28,2025-11-30,2,SI,Jaime Muñoz
+2049,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-29,2025-12-06,7,NO,Josefina Flores
+2050,6,2,Reclamo,1,Atendido,102,No Conformidad,WEB,Oficina Norte,2025-11-29,2025-12-01,2,SI,Konstantino Bravo
+2051,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-05,2025-11-08,3,SI,Laura Marín
+2052,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-05,2025-11-12,7,NO,Mariano Sepúlveda
+2053,6,2,Reclamo,1,Atendido,102,No Conformidad,EMAIL,Oficina Oeste,2025-11-06,2025-11-09,3,SI,Nélida Zambrano
+2054,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-06,2025-11-13,7,NO,Óscar Bustamante
+2055,6,3,Solicitud de Información,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-07,2025-11-10,3,SI,Prudencia Carrillo
+2056,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-07,2025-11-14,7,NO,Quirino Sandoval
+2057,6,1,Consulta General,1,Atendido,102,No Conformidad,TELEFONICA,Oficina Este,2025-11-08,2025-11-11,3,SI,Rosario Barrera
+2058,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Oeste,2025-11-08,2025-11-15,7,NO,Silvestre Aguirre
+2059,6,2,Reclamo,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-09,2025-11-12,3,SI,Tatiana Concha
+2060,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,WEB,Oficina Norte,2025-11-09,2025-11-16,7,SI,Ubaldo Rojas
+2061,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,PERSONAL,Oficina Centro,2025-11-10,2025-11-13,3,SI,Vanessa Páez
+2062,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,TELEFONICA,Oficina Este,2025-11-10,2025-11-17,7,NO,Willredo Soto
+2063,6,1,Consulta General,1,Atendido,101,Información,EMAIL,Oficina Oeste,2025-11-11,2025-11-14,3,SI,Ximena Dueñas
+2064,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Sur,2025-11-11,2025-11-18,7,NO,Yasna Valdez
+2065,6,2,Reclamo,1,Atendido,102,No Conformidad,WEB,Oficina Norte,2025-11-12,2025-11-15,3,SI,Zulema Cardoso
+2066,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Centro,2025-11-12,2025-11-19,7,NO,Abelardo Cortés
+2067,6,3,Solicitud de Información,1,Atendido,101,Información,TELEFONICA,Oficina Este,2025-11-13,2025-11-16,3,SI,Belinda Flores
+2068,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,EMAIL,Oficina Oeste,2025-11-13,2025-11-20,7,NO,Clemente Garrido
+2069,6,1,Consulta General,1,Atendido,102,No Conformidad,PERSONAL,Oficina Sur,2025-11-14,2025-11-17,3,SI,Dolores Gómez
+2070,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,WEB,Oficina Norte,2025-11-14,2025-11-21,7,NO,Epifanio Henríquez
+2071,6,2,Reclamo,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-15,2025-11-18,3,SI,Fortunato Ibáñez
+2072,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-15,2025-11-22,7,SI,Griselda Jara
+2073,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,EMAIL,Oficina Oeste,2025-11-16,2025-11-19,3,SI,Hermenegildo Morales
+2074,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-16,2025-11-23,7,NO,Isolda Navarro
+2075,6,1,Consulta General,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-17,2025-11-20,3,SI,Juvenal Orosco
+2076,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-17,2025-11-24,7,NO,Keiko Parra
+2077,6,2,Reclamo,1,Atendido,102,No Conformidad,TELEFONICA,Oficina Este,2025-11-18,2025-11-21,3,SI,Leticia Quiroga
+2078,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Oeste,2025-11-18,2025-11-25,7,NO,Macedonio Ríos
+2079,6,3,Solicitud de Información,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-19,2025-11-22,3,SI,Nabucodonosor Saldaña
+2080,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,WEB,Oficina Norte,2025-11-19,2025-11-26,7,NO,Obdulio Torres
+2081,6,1,Consulta General,1,Atendido,102,No Conformidad,PERSONAL,Oficina Centro,2025-11-20,2025-11-23,3,SI,Pascuala Vega
+2082,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,TELEFONICA,Oficina Este,2025-11-20,2025-11-27,7,NO,Quiteño Vargas
+2083,6,2,Reclamo,1,Atendido,101,Información,EMAIL,Oficina Oeste,2025-11-21,2025-11-24,3,SI,Rosalinda Ventura
+2084,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Sur,2025-11-21,2025-11-28,7,SI,Serafina Villegas
+2085,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,WEB,Oficina Norte,2025-11-22,2025-11-25,3,SI,Tarcilo Yáñez
+2086,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Centro,2025-11-22,2025-11-29,7,NO,Úrsula Zambrano
+2087,6,1,Consulta General,1,Atendido,101,Información,TELEFONICA,Oficina Este,2025-11-23,2025-11-26,3,SI,Valeriana Acuña
+2088,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,EMAIL,Oficina Oeste,2025-11-23,2025-11-30,7,NO,Waltraud Bello
+2089,6,2,Reclamo,1,Atendido,102,No Conformidad,PERSONAL,Oficina Sur,2025-11-24,2025-11-27,3,SI,Xerxes Celis
+2090,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,WEB,Oficina Norte,2025-11-24,2025-12-01,7,NO,Yoska Díaz
+2091,6,3,Solicitud de Información,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-25,2025-11-28,3,SI,Zinnia Encina
+2092,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-25,2025-12-02,7,NO,Agesilao Fuentes
+2093,6,1,Consulta General,1,Atendido,102,No Conformidad,EMAIL,Oficina Oeste,2025-11-26,2025-11-29,3,SI,Berenice Garay
+2094,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-26,2025-12-03,7,NO,Cupertino García
+2095,6,2,Reclamo,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-27,2025-11-30,3,SI,Dolce Gómez
+2096,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-27,2025-12-04,7,SI,Epaminondas Gracia
+2097,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,TELEFONICA,Oficina Este,2025-11-28,2025-12-01,3,SI,Fabiano Haro
+2098,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Oeste,2025-11-28,2025-12-05,7,NO,Graciano Ibañez
+2099,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-29,2025-12-02,3,SI,Heraclio Jalapa
+2100,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,WEB,Oficina Norte,2025-11-29,2025-12-06,7,NO,Ilario Jaramillo
+2101,6,2,Reclamo,1,Atendido,102,No Conformidad,PERSONAL,Oficina Centro,2025-11-01,2025-11-05,4,SI,Juan Arrieta
+2102,6,1,Consulta General,1,Atendido,101,Información,TELEFONICA,Oficina Este,2025-11-02,2025-11-06,4,SI,Jacinta Becerra
+2103,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,EMAIL,Oficina Oeste,2025-11-03,2025-11-07,4,NO,Jenaro Cabrera
+2104,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-04,2025-11-08,4,NO,Jesús Contreras
+2105,6,1,Consulta General,1,Atendido,102,No Conformidad,WEB,Oficina Norte,2025-11-05,2025-11-09,4,SI,Joaquín Díaz
+2106,6,3,Solicitud de Información,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-06,2025-11-10,4,SI,Josefa Encina
+2107,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-07,2025-11-11,4,NO,Juana Fernández
+2108,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Oeste,2025-11-08,2025-11-12,4,NO,Justino García
+2109,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,PERSONAL,Oficina Sur,2025-11-09,2025-11-13,4,SI,Julio González
+2110,6,2,Reclamo,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-10,2025-11-14,4,SI,Juliana Gutiérrez
+2111,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-11,2025-11-15,4,SI,Julien Henríquez
+2112,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,TELEFONICA,Oficina Este,2025-11-12,2025-11-16,4,NO,Julieta Ibáñez
+2113,6,2,Reclamo,1,Atendido,102,No Conformidad,EMAIL,Oficina Oeste,2025-11-13,2025-11-17,4,SI,Julius Jara
+2114,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-14,2025-11-18,4,SI,Junio López
+2115,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,WEB,Oficina Norte,2025-11-15,2025-11-19,4,NO,Junípero Morales
+2116,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Centro,2025-11-16,2025-11-20,4,NO,Justa Navarro
+2117,6,1,Consulta General,1,Atendido,102,No Conformidad,TELEFONICA,Oficina Este,2025-11-17,2025-11-21,4,SI,Justicia Ortiz
+2118,6,3,Solicitud de Información,1,Atendido,101,Información,EMAIL,Oficina Oeste,2025-11-18,2025-11-22,4,SI,Juvencio Pérez
+2119,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Sur,2025-11-19,2025-11-23,4,SI,Justo Ramírez
+2120,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,WEB,Oficina Norte,2025-11-20,2025-11-24,4,NO,Justus Riquelme
+2121,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,PERSONAL,Oficina Centro,2025-11-21,2025-11-25,4,SI,Juvénal Sáez
+2122,6,2,Reclamo,1,Atendido,101,Información,TELEFONICA,Oficina Este,2025-11-22,2025-11-26,4,SI,Juvenal Sandoval
+2123,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,EMAIL,Oficina Oeste,2025-11-23,2025-11-27,4,SI,Juverina Torres
+2124,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-24,2025-11-28,4,NO,Juventa Valdez
+2125,6,2,Reclamo,1,Atendido,102,No Conformidad,WEB,Oficina Norte,2025-11-25,2025-11-29,4,SI,Juves Vargas
+2126,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-26,2025-11-30,4,SI,Juvencia Vega
+2127,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-27,2025-12-01,4,NO,Juven Ventura
+2128,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Oeste,2025-11-28,2025-12-02,4,NO,Juvencia Villegas
+2129,6,1,Consulta General,1,Atendido,102,No Conformidad,PERSONAL,Oficina Sur,2025-11-29,2025-12-03,4,SI,Juvert Yáñez
+2130,6,3,Solicitud de Información,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-30,2025-12-04,4,SI,Juvenita Zambrano
+2131,6,2,Reclamo,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-01,2025-11-06,5,SI,Juvenino Acuña
+2132,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,TELEFONICA,Oficina Este,2025-11-02,2025-11-07,5,NO,Juvencia Bello
+2133,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,EMAIL,Oficina Oeste,2025-11-03,2025-11-08,5,NO,Juvén Celis
+2134,6,2,Reclamo,1,Atendido,102,No Conformidad,PERSONAL,Oficina Sur,2025-11-04,2025-11-09,5,SI,Juvencia Díaz
+2135,6,1,Consulta General,1,Atendido,101,Información,WEB,Oficina Norte,2025-11-05,2025-11-10,5,SI,Juvenal Encina
+2136,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Centro,2025-11-06,2025-11-11,5,NO,Juven Fuentes
+2137,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,TELEFONICA,Oficina Este,2025-11-07,2025-11-12,5,SI,Juvencia García
+2138,6,1,Consulta General,1,Atendido,102,No Conformidad,EMAIL,Oficina Oeste,2025-11-08,2025-11-13,5,SI,Juvenal Gómez
+2139,6,3,Solicitud de Información,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-09,2025-11-14,5,SI,Juven González
+2140,6,2,Reclamo,3,En Proceso,104,Cambio de Titular,WEB,Oficina Norte,2025-11-10,2025-11-15,5,NO,Juvencia Gutiérrez
+2141,6,1,Consulta General,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-11,2025-11-16,5,SI,Juvenal Henríquez
+2142,6,3,Solicitud de Información,1,Atendido,102,No Conformidad,TELEFONICA,Oficina Este,2025-11-12,2025-11-17,5,SI,Juven Ibáñez
+2143,6,2,Reclamo,1,Atendido,101,Información,EMAIL,Oficina Oeste,2025-11-13,2025-11-18,5,SI,Juvencia Jara
+2144,6,1,Consulta General,3,En Proceso,104,Cambio de Titular,PERSONAL,Oficina Sur,2025-11-14,2025-11-19,5,NO,Juvenal López
+2145,6,3,Solicitud de Información,2,Pendiente,103,Datos Incompletos,WEB,Oficina Norte,2025-11-15,2025-11-20,5,NO,Juven Morales
+2146,6,2,Reclamo,1,Atendido,102,No Conformidad,PERSONAL,Oficina Centro,2025-11-16,2025-11-21,5,SI,Juvencia Navarro
+2147,6,1,Consulta General,1,Atendido,101,Información,TELEFONICA,Oficina Este,2025-11-17,2025-11-22,5,SI,Juvenal Ortiz
+2148,6,3,Solicitud de Información,3,En Proceso,104,Cambio de Titular,EMAIL,Oficina Oeste,2025-11-18,2025-11-23,5,NO,Juven Pérez
+2149,6,2,Reclamo,2,Pendiente,103,Datos Incompletos,PERSONAL,Oficina Sur,2025-11-19,2025-11-24,5,SI,Juvencia Ramírez
+2150,6,1,Consulta General,1,Atendido,102,No Conformidad,WEB,Oficina Norte,2025-11-20,2025-11-25,5,SI,Juvenal Riquelme

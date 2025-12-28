@@ -1,0 +1,41 @@
+.notfound-wrapper {
+  padding: 2rem;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.notfound-container {
+  display: inline-block;
+  padding: 3rem 2rem;
+  background-color: var(--color-dark);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  max-width: 500px;
+}
+
+.notfound-h1 {
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+}
+
+.notfound-h2 {
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.notfound-p {
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.notfound-link {
+  padding: 0.75rem 2rem;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 6px;
+  display: inline-block;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}

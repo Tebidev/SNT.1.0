@@ -1,0 +1,116 @@
+.empresas-wrapper {
+  padding: 2rem;
+}
+
+.empresas-loading {
+  padding: 2rem;
+  text-align: center;
+}
+
+.empresas-loading-box {
+  display: inline-block;
+  padding: 2rem 4rem;
+  background-color: var(--color-dark);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.empresas-loading-text {
+  color: var(--text-secondary);
+}
+
+.empresas-error {
+  padding: 2rem;
+}
+
+.empresas-error-box {
+  padding: 1.5rem;
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--error);
+  border-radius: 8px;
+  color: #FECACA;
+}
+
+.empresas-title {
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.empresas-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.empresas-table-container {
+  margin-top: 2rem;
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--color-dark);
+}
+
+.empresas-empty-message {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.empresas-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.empresas-table-header {
+  background-color: var(--color-medium);
+  border-bottom: 2px solid var(--border);
+}
+
+.empresas-table-th {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  color: var(--primary-color);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.empresas-table-row {
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.empresas-table-row:hover {
+  background-color: var(--color-medium);
+}
+
+.empresas-table-row-even {
+  background-color: var(--color-dark);
+}
+
+.empresas-table-row-odd {
+  background-color: var(--color-darkest);
+}
+
+.empresas-table-td {
+  padding: 1rem 1.5rem;
+  color: var(--text-primary);
+}
+
+.empresas-table-td-code {
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.empresas-table-td-empresa {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.empresas-table-td-direccion {
+  color: var(--text-secondary);
+  font-size: var(--font-size-lg-2);
+}
+
+.empresas-table-td-rut {
+  color: var(--primary-color);
+  font-weight: 500;
+}

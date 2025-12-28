@@ -1,0 +1,184 @@
+/* Indicadores Component */
+
+.indicadores-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+  flex: 1;
+  min-height: 0;
+}
+
+.indicadores-loading,
+.indicadores-error,
+.indicadores-empty {
+  padding: 20px;
+  text-align: center;
+  color: #a0aec0;
+  font-size: 14px;
+}
+
+.indicadores-error {
+  color: #ff6b6b;
+  background-color: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  border-radius: 4px;
+}
+
+/* Grid de Indicadores Principales - Apiladas verticalmente */
+.indicadores-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  justify-content: stretch;
+}
+
+.indicadores-grid::-webkit-scrollbar {
+  width: 8px;
+}
+
+.indicadores-grid::-webkit-scrollbar-track {
+  background: rgba(60, 70, 84, 0.3);
+  border-radius: 4px;
+}
+
+.indicadores-grid::-webkit-scrollbar-thumb {
+  background: #5a7a9a;
+  border-radius: 4px;
+}
+
+.indicadores-grid::-webkit-scrollbar-thumb:hover {
+  background: #5a6a7a;
+}
+
+/* Tarjeta de Indicador - Layout Horizontal */
+.indicador-card {
+  background: linear-gradient(135deg, #2A3442 0%, #1f2937 100%);
+  border: 2px solid #3C4654;
+  border-radius: 8px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 12px;
+  align-items: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  flex: 1;
+  cursor: pointer;
+  width: 100%;
+  min-height: 60px;
+  overflow: visible;
+  position: relative;
+  z-index: 1;
+}
+
+.indicador-card:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  border-color: #5a7a9a;
+}
+
+.indicador-card.selected {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.indicador-card.cumple-exigencia.selected {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
+}
+
+.indicador-card.no-cumple-exigencia.selected {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.6);
+}
+
+/* Estados según cumplimiento de exigencia */
+.indicador-card.cumple-exigencia {
+  border-color: #10B981;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(16, 185, 129, 0.05) 100%),
+              linear-gradient(135deg, #2A3442 0%, #1f2937 100%);
+}
+
+.indicador-card.cumple-exigencia .indicador-value {
+  color: #10B981;
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+}
+
+.indicador-card.no-cumple-exigencia {
+  border-color: #EF4444;
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.1) 0%, rgba(239, 68, 68, 0.05) 100%),
+              linear-gradient(135deg, #2A3442 0%, #1f2937 100%);
+}
+
+.indicador-card.no-cumple-exigencia .indicador-value {
+  color: #EF4444;
+  text-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+}
+
+/* Valor a la izquierda - 30% del ancho */
+.indicador-value {
+  font-size: clamp(16px, 2.5vw, 22px);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  transition: all 0.3s ease;
+  min-width: 50px;
+  overflow: hidden;
+  word-break: break-word;
+}
+
+/* Contenido a la derecha */
+.indicador-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.indicador-label {
+  font-size: clamp(11px, 1.3vw, 13px);
+  font-weight: 600;
+  color: #ffffff;
+  white-space: normal;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.indicador-stats {
+  font-size: clamp(10px, 1vw, 12px);
+  color: #a0aec0;
+  white-space: normal;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .indicador-card {
+    min-height: 55px;
+    max-height: 70px;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .indicador-value {
+    font-size: clamp(16px, 2.5vw, 20px);
+  }
+
+  .indicador-label {
+    font-size: clamp(11px, 1.3vw, 12px);
+  }
+
+  .indicador-stats {
+    font-size: clamp(10px, 1vw, 11px);
+  }
+}
+

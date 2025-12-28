@@ -1,0 +1,540 @@
+/* Estilos específicos para Solicitudes de Conexión */
+
+.solicitudes-conexion-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background-color: #1C2430;
+  color: #FFFFFF;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.solicitudes-conexion-title {
+  margin: 0;
+  padding: 0.5rem 2rem;
+  background-color: #2A3442;
+  border-bottom: 1px solid #3C4654;
+  font-weight: 600;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+}
+
+.solicitudes-conexion-filtros-activos {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  background-color: #1C2430;
+  border-bottom: 1px solid #3C4654;
+  flex-shrink: 0;
+}
+
+.btn-limpiar-filtros-conexion {
+  padding: 0.5rem 1rem;
+  background-color: #3B82F6;
+  border: none;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-limpiar-filtros-conexion:hover {
+  background-color: #2563EB;
+  transform: translateY(-2px);
+}
+
+.btn-limpiar-filtros-conexion:active {
+  transform: translateY(0);
+}
+
+.solicitudes-conexion-error-message {
+  padding: 1rem 2rem;
+  background-color: #DC2626;
+  border-left: 4px solid #991B1B;
+  color: #FFFFFF;
+  font-weight: 500;
+  margin: 1rem;
+  border-radius: 4px;
+}
+
+.solicitudes-conexion-loading {
+  padding: 2rem;
+  text-align: center;
+  color: #9CA3AF;
+  font-size: 1rem;
+}
+
+.solicitudes-conexion-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #9CA3AF;
+  font-size: 1rem;
+  background-color: #1C2430;
+}
+
+.solicitudes-conexion-error-section {
+  background-color: #DC2626;
+  padding: 1rem 2rem;
+  border-left: 4px solid #991B1B;
+  margin: 1rem;
+  border-radius: 4px;
+}
+
+.solicitudes-conexion-error-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.solicitudes-conexion-error-section-header h3 {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+}
+
+.solicitudes-conexion-error-instruction {
+  color: #FFFFFF;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+.solicitudes-conexion-exit-button {
+  padding: 0.5rem 1.5rem;
+  background-color: #FFFFFF;
+  color: #DC2626;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.solicitudes-conexion-exit-button:hover {
+  background-color: #F3F4F6;
+}
+
+.solicitudes-conexion-table-container {
+  flex: 1;
+  overflow: auto;
+  padding: 0 2rem;
+  margin: 1rem 0;
+}
+
+.solicitudes-conexion-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  background-color: #2A3442;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.solicitudes-conexion-table thead {
+  background-color: #3C4654;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.solicitudes-conexion-table th {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid #4B5563;
+  color: #E5E7EB;
+}
+
+.solicitudes-conexion-table tbody tr {
+  border-bottom: 1px solid #3C4654;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.solicitudes-conexion-table tbody tr:hover {
+  background-color: #3C4654;
+}
+
+.solicitudes-conexion-table td {
+  padding: 0.75rem 1rem;
+  color: #D1D5DB;
+}
+
+.solicitudes-conexion-table-row-error {
+  background-color: #7F1D1D;
+}
+
+.solicitudes-conexion-table-row-error:hover {
+  background-color: #991B1B;
+}
+
+.solicitudes-conexion-error-row-line {
+  font-weight: 600;
+  color: #FCA5A5;
+}
+
+.solicitudes-conexion-error-row-content {
+  color: #FECACA;
+}
+
+.solicitudes-conexion-error-field {
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.solicitudes-conexion-error-value {
+  color: #FCA5A5;
+  font-style: italic;
+}
+
+.solicitudes-conexion-footer {
+  padding: 1rem 2rem;
+  background-color: #2A3442;
+  border-top: 1px solid #3C4654;
+  flex-shrink: 0;
+}
+
+.solicitudes-conexion-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  color: #D1D5DB;
+}
+
+.solicitudes-conexion-delete-all-button {
+  padding: 0.5rem 1rem;
+  background-color: #FF6B6B;
+  border: none;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.solicitudes-conexion-delete-all-button:hover {
+  background-color: #FF5252;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.solicitudes-conexion-delete-all-button:active {
+  transform: translateY(0);
+}
+
+.solicitudes-conexion-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.pagination-btn {
+  padding: 0.5rem 0.75rem;
+  background-color: #3C4654;
+  border: 1px solid #4B5563;
+  color: #D1D5DB;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: #4B5563;
+  color: #FFFFFF;
+  border-color: #6B7280;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  color: #D1D5DB;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.pagination-info strong {
+  color: #FFFFFF;
+}
+
+/* Estilos para los filtros de columna en la tabla */
+.filtros-encabezado th {
+  padding: 0.5rem 1rem !important;
+  background-color: #2A3442 !important;
+  border-bottom: 1px solid #3C4654 !important;
+}
+
+/* Estilos generales para compatibilidad */
+.solicitudes-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background-color: #1C2430;
+  color: #FFFFFF;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.solicitudes-title {
+  margin: 0;
+  padding: 0.5rem 2rem;
+  background-color: #2A3442;
+  border-bottom: 1px solid #3C4654;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.solicitudes-filtros-activos {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  background-color: #1C2430;
+  border-bottom: 1px solid #3C4654;
+  flex-shrink: 0;
+}
+
+.btn-limpiar-filtros {
+  padding: 0.5rem 1rem;
+  background-color: #3B82F6;
+  border: none;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-limpiar-filtros:hover {
+  background-color: #2563EB;
+  transform: translateY(-2px);
+}
+
+.btn-limpiar-filtros:active {
+  transform: translateY(0);
+}
+
+.solicitudes-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.solicitudes-error-message {
+  padding: 1rem 2rem;
+  background-color: #DC2626;
+  border-left: 4px solid #991B1B;
+  color: #FFFFFF;
+  font-weight: 500;
+  margin: 1rem;
+  border-radius: 4px;
+}
+
+.solicitudes-loading {
+  padding: 2rem;
+  text-align: center;
+  color: #9CA3AF;
+  font-size: 1rem;
+}
+
+.solicitudes-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #9CA3AF;
+  font-size: 1rem;
+  background-color: #1C2430;
+}
+
+.solicitudes-error-section {
+  background-color: #DC2626;
+  padding: 1rem 2rem;
+  border-left: 4px solid #991B1B;
+  margin: 1rem;
+  border-radius: 4px;
+}
+
+.solicitudes-error-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.solicitudes-error-section-header h3 {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+}
+
+.solicitudes-error-instruction {
+  color: #FFFFFF;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+.solicitudes-exit-button {
+  padding: 0.5rem 1.5rem;
+  background-color: #FFFFFF;
+  color: #DC2626;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.solicitudes-exit-button:hover {
+  background-color: #F3F4F6;
+}
+
+.solicitudes-table-container {
+  flex: 1;
+  overflow: auto;
+  padding: 0 2rem;
+  margin: 1rem 0;
+}
+
+.solicitudes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  background-color: #2A3442;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.solicitudes-table thead {
+  background-color: #3C4654;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.solicitudes-table th {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid #4B5563;
+  color: #E5E7EB;
+}
+
+.solicitudes-table tbody tr {
+  border-bottom: 1px solid #3C4654;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.solicitudes-table tbody tr:hover {
+  background-color: #3C4654;
+}
+
+.solicitudes-table td {
+  padding: 0.75rem 1rem;
+  color: #D1D5DB;
+}
+
+.solicitudes-table-row-error {
+  background-color: #7F1D1D;
+}
+
+.solicitudes-table-row-error:hover {
+  background-color: #991B1B;
+}
+
+.solicitudes-error-row-line {
+  font-weight: 600;
+  color: #FCA5A5;
+}
+
+.solicitudes-error-row-content {
+  color: #FECACA;
+}
+
+.solicitudes-error-field {
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.solicitudes-error-value {
+  color: #FCA5A5;
+  font-style: italic;
+}
+
+.solicitudes-footer {
+  padding: 1rem 2rem;
+  background-color: #2A3442;
+  border-top: 1px solid #3C4654;
+  flex-shrink: 0;
+}
+
+.solicitudes-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  color: #D1D5DB;
+}
+
+.solicitudes-delete-all-button {
+  padding: 0.5rem 1rem;
+  background-color: #FF6B6B;
+  border: none;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.solicitudes-delete-all-button:hover {
+  background-color: #FF5252;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.solicitudes-delete-all-button:active {
+  transform: translateY(0);
+}
+
+.solicitudes-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+/* Estilos para empresa específica */
+.empresa-99 {
+  border-left: 3px solid #3B82F6;
+}
+
+.empresa-1 {
+  border-left: 3px solid #F59E0B;
+}
+
+.empresa-2 {
+  border-left: 3px solid #06B6D4;
+}
+
+.empresa-4 {
+  border-left: 3px solid #10B981;
+}
+
+.empresa-3 {
+  border-left: 3px solid #EF5350;
+}

@@ -1,0 +1,306 @@
+/* Estilos para SolicitudesReportes */
+
+.solicitudes-reportes-wrapper {
+  padding: 2rem;
+  color: #FFFFFF;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 100%);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.solicitudes-reportes-title {
+  margin: 0 0 30px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+/* Sección de Filtros */
+.solicitudes-reportes-filters-section {
+  background: #2A3442;
+  border: 1px solid #3C4654;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.solicitudes-reportes-filters-title {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.solicitudes-reportes-filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.solicitudes-reportes-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.solicitudes-reportes-filter-group label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #B0B8C4;
+  letter-spacing: 0.5px;
+}
+
+.solicitudes-reportes-select,
+.solicitudes-reportes-input {
+  padding: 10px;
+  background: #1C2430;
+  border: 1px solid #3C4654;
+  border-radius: 4px;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s;
+}
+
+.solicitudes-reportes-select:focus,
+.solicitudes-reportes-input:focus {
+  outline: none;
+  border-color: #4A5568;
+  box-shadow: 0 0 8px rgba(74, 85, 104, 0.3);
+  background: #252D3F;
+}
+
+.solicitudes-reportes-select option {
+  background: #1C2430;
+  color: #FFFFFF;
+}
+
+.solicitudes-reportes-filter-buttons {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+/* Botones */
+.solicitudes-reportes-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.solicitudes-reportes-btn-primary {
+  background: #3B82F6;
+  color: #FFFFFF;
+}
+
+.solicitudes-reportes-btn-primary:hover {
+  background: #2563EB;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.solicitudes-reportes-btn-secondary {
+  background: #3C4654;
+  color: #FFFFFF;
+  border: 1px solid #4A5568;
+}
+
+.solicitudes-reportes-btn-secondary:hover {
+  background: #4A5568;
+  border-color: #5A6578;
+}
+
+/* Sección de Resultados */
+.solicitudes-reportes-results-section {
+  background: #2A3442;
+  border: 1px solid #3C4654;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.solicitudes-reportes-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #3C4654;
+}
+
+.solicitudes-reportes-results-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.solicitudes-reportes-results-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.solicitudes-reportes-count {
+  background: #3C4654;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #3B82F6;
+}
+
+/* Error */
+.solicitudes-reportes-error {
+  background: #4A2C2C;
+  border: 1px solid #FF6B6B;
+  border-radius: 4px;
+  padding: 15px;
+  color: #FF9999;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+/* Loading */
+.solicitudes-reportes-loading {
+  text-align: center;
+  padding: 40px 20px;
+  color: #B0B8C4;
+  font-size: 13px;
+}
+
+/* Botones de Exportación */
+.solicitudes-reportes-export-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* Tabla */
+.solicitudes-reportes-table-container {
+  background: #1C2430;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  max-height: 600px;
+  overflow-y: auto;
+  border: 1px solid #3C4654;
+}
+
+.solicitudes-reportes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.solicitudes-reportes-table thead {
+  background: #0F1620;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.solicitudes-reportes-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #FFFFFF;
+  border-bottom: 2px solid #3C4654;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.solicitudes-reportes-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #2A3442;
+  color: #FFFFFF;
+}
+
+.solicitudes-reportes-table tbody tr:hover {
+  background: #2A3442;
+  transition: background 0.2s;
+}
+
+/* Badges */
+.solicitudes-reportes-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.solicitudes-reportes-badge-success {
+  background: rgba(59, 130, 246, 0.2);
+  color: #3B82F6;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+}
+
+.solicitudes-reportes-badge-danger {
+  background: rgba(255, 107, 107, 0.2);
+  color: #FF9999;
+  border: 1px solid rgba(255, 107, 107, 0.4);
+}
+
+/* Estados vacío y sin datos */
+.solicitudes-reportes-no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: #B0B8C4;
+  font-size: 13px;
+  background: #1C2430;
+  border-radius: 8px;
+  border: 1px dashed #3C4654;
+}
+
+.solicitudes-reportes-no-data {
+  text-align: center;
+  padding: 60px 20px;
+  color: #B0B8C4;
+  font-size: 13px;
+  background: #1C2430;
+  border-radius: 8px;
+  border: 1px dashed #3C4654;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .solicitudes-reportes-filters-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solicitudes-reportes-results-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .solicitudes-reportes-export-buttons {
+    flex-direction: column;
+  }
+
+  .solicitudes-reportes-btn {
+    width: 100%;
+  }
+}

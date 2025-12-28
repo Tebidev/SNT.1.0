@@ -1,0 +1,114 @@
+.reportes-container {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.reportes-container h2 {
+  color: var(--primary-color, #3B82F6);
+  margin-bottom: 20px;
+}
+
+.reportes-section {
+  background: var(--surface, #263347);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.reportes-section h3 {
+  color: var(--primary-color, #3B82F6);
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.reportes-section p {
+  color: var(--text-secondary, #A1A5B2);
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.reportes-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.reportes-section ul li {
+  color: var(--text-secondary, #A1A5B2);
+  padding: 8px 0 8px 25px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.reportes-section ul li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color, #3B82F6);
+  font-weight: bold;
+}
+
+.reportes-section ul li strong {
+  color: var(--text-primary, #E5E9F0);
+}
+
+.btn-export {
+  background: linear-gradient(135deg, var(--primary-color, #3B82F6), #2563EB);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-export:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+  background: linear-gradient(135deg, #2563EB, #1D4ED8);
+}
+
+.btn-export:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-export:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #EF4444;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-top: 15px;
+  border-left: 4px solid #EF4444;
+}
+
+@media (max-width: 768px) {
+  .reportes-container {
+    padding: 15px;
+  }
+
+  .reportes-section {
+    padding: 15px;
+  }
+
+  .reportes-container h2 {
+    font-size: 24px;
+  }
+
+  .btn-export {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,7 @@
+SOLICITUD_ID,EMPRESA_ID,TIPO_ID,TIPO_SOLICITUD,ESTADO_ID,ESTADO,CAUSA_ID,CAUSA,TIPO_INGRESO,NM_OFICINA,FECHA_SOLICITUD,FECHA_ATENCION,DIAS_DIF,EN_PLAZO,EJECUTIVO
+SOL521001,1,1,Nueva Conexión,1,Ingresada,,Ninguna,Presencial,Oficina Central,2025-12-15,,0,SI,Juan Pérez
+SOL521002,1,2,Cambio Tarifa,1,En Revisión,1,Trámite en proceso,Email,Oficina Centro,2025-12-10,2025-12-20,10,NO,María García
+SOL521003,2,1,Nueva Conexión,2,Completada,,,Presencial,Oficina Sur,2025-11-15,2025-12-01,16,SI,Carlos López
+SOL521004,99,3,Ampliación Carga,1,Ingresada,2,Requiere inspección,Telefónico,Oficina Norte,2025-12-12,,0,SI,Pedro Sánchez
+SOL521005,4,1,Nueva Conexión,3,Cerrada,3,Cliente desistió,Presencial,Oficina Este,2025-11-01,2025-11-30,29,SI,Ana Martínez
+SOL521006,3,2,Cambio Potencia,2,En Proceso,,,Email,Oficina Oeste,2025-12-05,2025-12-15,10,NO,Roberto Díaz

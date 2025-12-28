@@ -1,0 +1,126 @@
+.art59-container {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  background-color: #1C2430;
+  color: #FFFFFF;
+}
+
+.art59-sidebar {
+  background-color: #3C4654;
+  color: #FFFFFF;
+  padding: 1.5rem 0;
+  width: 120px;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+  border-right: 1px solid #2A3442;
+  flex-shrink: 0;
+}
+
+.art59-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.art59-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0.75rem;
+  color: #B0B8C4;
+  background: none;
+  border: none;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+  font-size: var(--font-size-sm-2);
+  text-transform: uppercase;
+  font-weight: 600;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.art59-nav-link:hover {
+  background-color: #4A5568;
+  border-left-color: #3B82F6;
+  color: #FFFFFF;
+}
+
+.art59-nav-link.active {
+  background-color: #4A5568;
+  border-left-color: #3B82F6;
+  color: #FFFFFF;
+}
+
+.art59-nav-label {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-word;
+}
+
+.art59-main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.seccion-contenido {
+  background-color: #2A3442;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.seccion-contenido h2 {
+  margin-bottom: 1.5rem;
+  color: #FFFFFF;
+}
+
+.seccion-contenido p {
+  line-height: 1.6;
+  color: #D1D5DB;
+  margin-bottom: 1rem;
+}
+
+/* Scrollbar personalizado */
+.art59-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.art59-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.art59-sidebar::-webkit-scrollbar-thumb {
+  background: #3B82F6;
+  border-radius: 3px;
+}
+
+.art59-sidebar::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+.art59-main::-webkit-scrollbar {
+  width: 8px;
+}
+
+.art59-main::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.art59-main::-webkit-scrollbar-thumb {
+  background: #3B82F6;
+  border-radius: 4px;
+}
+
+.art59-main::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}

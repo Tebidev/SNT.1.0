@@ -1,0 +1,21 @@
+SOLICITUD,EMPRESA_ID,TIPO_ID,TIPO_SOLICITUD,ESTADO_ID,ESTADO,CAUSA_ID,CAUSA,TIPO_INGRESO,NM_OFICINA,FECHA_SOLICITUD,FECHA_ATENCION,DIAS_DIF,EN_PLAZO,EJECUTIVO
+1001,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Centro,2025-11-01,2025-11-02,1,SI,Juan Pérez
+1002,6,2,Reclamo,2,Pendiente,102,No Conformidad,TELEFONICA,Oficina Sur,2025-11-02,2025-11-06,4,SI,María García
+1003,6,1,Consulta General,1,Atendido,101,Información,EMAIL,Oficina Norte,2025-11-03,2025-11-09,6,NO,Pedro López
+1004,6,3,Solicitud de Información,1,Atendido,103,Datos Incompletos,PERSONAL,Oficina Centro,2025-11-04,2025-11-05,1,SI,Carlos Mendez
+1005,6,2,Reclamo,2,En Proceso,,Falta Documentación,TELEFONICA,Oficina Este,2025-11-05,2025-11-17,12,NO,Ana Rodríguez
+1006,6,1,Consulta General,1,Atendido,101,Información,PERSONAL,Oficina Sur,2025-11-06,2025-11-07,1,SI,Roberto Silva
+1007,6,4,Consulta Técnica,1,Atendido,104,Problema Técnico,EMAIL,Oficina Oeste,2025-11-07,2025-11-14,7,NO,Laura Martínez
+1008,6,2,Reclamo,1,Atendido,102,No Conformidad,PERSONAL,Oficina Norte,2025-11-08,2025-11-09,1,SI,Miguel Torres
+1009,6,1,Consulta General,2,Pendiente,,Pendiente Revisión,TELEFONICA,Oficina Centro,2025-11-09,2025-11-17,8,NO,Diana Cruz
+1010,6,3,Solicitud de Información,1,Atendido,103,Datos Solicitados,EMAIL,Oficina Zona 6,2025-11-10,2025-11-17,7,SI,Fernando López
+1011,6,2,Reclamo,1,Atendido,102,Resuelto,PERSONAL,Oficina Sur,2025-11-11,2025-11-12,1,SI,Patricia González
+1012,6,4,Consulta Técnica,1,Atendido,104,Orientación Técnica,TELEFONICA,Oficina Este,2025-11-12,2025-11-19,7,SI,Javier Ramírez
+1013,6,1,Consulta General,1,Atendido,101,Información,EMAIL,Oficina Norte,2025-11-13,2025-11-14,1,SI,Sofía Moreno
+1014,6,2,Reclamo,2,En Proceso,102,Evaluación,PERSONAL,Oficina Oeste,2025-11-14,2025-12-02,18,NO,Ricardo Soto
+1015,6,3,Solicitud de Información,1,Atendido,103,Información Completa,TELEFONICA,Oficina Centro,2025-11-15,2025-11-16,1,SI,Valentina Ruiz
+1016,6,4,Consulta Técnica,1,Atendido,104,Soporte Técnico,PERSONAL,Oficina Zona 6,2025-11-16,2025-11-23,7,SI,Andrés Vargas
+1017,6,1,Consulta General,1,Atendido,101,Consulta Resuelta,EMAIL,Oficina Este,2025-11-17,2025-11-18,1,SI,Gabriela Flores
+1018,6,2,Reclamo,2,Pendiente,,Pendiente Resolución,PERSONAL,Oficina Sur,2025-11-18,2025-12-11,23,NO,Marcelo Díaz
+1019,6,3,Solicitud de Información,1,Atendido,103,Respuesta Entregada,TELEFONICA,Oficina Oeste,2025-11-19,2025-11-20,1,SI,Catalina Parra
+1020,6,4,Consulta Técnica,1,Atendido,104,Orientación Finalizada,EMAIL,Oficina Norte,2025-11-20,2025-11-26,6,SI,Benjamín Castro

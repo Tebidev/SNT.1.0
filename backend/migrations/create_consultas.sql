@@ -1,0 +1,30 @@
+-- Crear tabla dbo.CONSULTAS
+CREATE TABLE dbo.CONSULTAS (
+    SOLICITUD BIGINT NOT NULL,
+    EMPRESA_ID INT NOT NULL,
+    TIPO_ID INT NOT NULL,
+    TIPO_SOLICITUD VARCHAR(150) NOT NULL,
+    ESTADO_ID INT NOT NULL,
+    ESTADO VARCHAR(50) NOT NULL,
+    CAUSA_ID INT NULL,
+    CAUSA VARCHAR(150) NULL,
+    TIPO_INGRESO VARCHAR(30) NOT NULL,
+    NM_OFICINA VARCHAR(150) NOT NULL,
+    FECHA_SOLICITUD DATE NOT NULL,
+    FECHA_ATENCION DATE NOT NULL,
+    DIAS_DIF INT NOT NULL,
+    EN_PLAZO VARCHAR(2) NOT NULL,
+    EJECUTIVO VARCHAR(150) NOT NULL,
+    
+    -- Clave primaria
+    PRIMARY KEY (SOLICITUD)
+);
+
+-- Crear índice por (EMPRESA_ID, FECHA_SOLICITUD)
+CREATE INDEX IX_CONSULTAS_empresa_fecha 
+    ON dbo.CONSULTAS (EMPRESA_ID, FECHA_SOLICITUD);
+
+-- Comentarios opcionales para documentación
+-- Tabla de consultas para registro de solicitudes de consulta
+-- EN_PLAZO: valores 'SI' o 'NO'
+-- CAUSA_ID y CAUSA: campos opcionales que pueden venir nulos

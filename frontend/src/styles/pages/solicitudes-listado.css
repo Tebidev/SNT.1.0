@@ -1,0 +1,272 @@
+/* Estilos para SolicitudesListado */
+
+.solicitudes-listado-wrapper {
+  padding: 2rem;
+  color: #FFFFFF;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 100%);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.solicitudes-listado-title {
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+/* Sección de error con validación */
+.solicitudes-listado-error-section {
+  background: #4A2C2C;
+  border: 1px solid #FF6B6B;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+.solicitudes-listado-error-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.solicitudes-listado-error-section h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #FF6B6B;
+}
+
+.solicitudes-listado-error-instruction {
+  font-size: 13px;
+  color: #CCCCCC;
+  margin-top: 5px;
+}
+
+.solicitudes-listado-exit-button {
+  padding: 8px 16px;
+  background: #FF6B6B;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.solicitudes-listado-exit-button:hover {
+  background: #FF5252;
+}
+
+/* Tabla de errores */
+.solicitudes-listado-table-container {
+  background: #2A3442;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.solicitudes-listado-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.solicitudes-listado-table thead {
+  background: #1C2430;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.solicitudes-listado-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #FFFFFF;
+  border-bottom: 2px solid #3C4654;
+}
+
+.solicitudes-listado-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #3C4654;
+  color: #FFFFFF;
+}
+
+.solicitudes-listado-table-row:hover {
+  background: #3C4654;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.solicitudes-listado-table-row-error {
+  background: #4A2C2C;
+}
+
+.solicitudes-listado-table-row-error:hover {
+  background: #5A3C3C;
+}
+
+.solicitudes-listado-error-row-line {
+  color: #FF9999;
+  font-weight: 600;
+  width: 80px;
+}
+
+.solicitudes-listado-error-row-content {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.solicitudes-listado-error-field {
+  color: #FF6B6B;
+  font-weight: 600;
+}
+
+.solicitudes-listado-error-value {
+  color: #CCCCCC;
+  font-style: italic;
+  font-size: 12px;
+}
+
+/* Mensaje de error general */
+.solicitudes-listado-error-message {
+  background: #4A2C2C;
+  border: 1px solid #FF6B6B;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 20px;
+  color: #FF9999;
+  font-size: 13px;
+}
+
+/* Estado cargando */
+.solicitudes-listado-loading {
+  text-align: center;
+  padding: 40px 20px;
+  color: #AAAAAA;
+  font-size: 14px;
+}
+
+/* Estado vacío */
+.solicitudes-listado-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #AAAAAA;
+  font-size: 14px;
+  background: #2A3442;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* Filtros activos */
+.solicitudes-listado-filtros-activos {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-limpiar-filtros-listado {
+  padding: 8px 16px;
+  background: #FF6B6B;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn-limpiar-filtros-listado:hover {
+  background: #FF5252;
+}
+
+/* Footer con paginación */
+.solicitudes-listado-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 15px;
+  background: #2A3442;
+  border-radius: 8px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.solicitudes-listado-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+}
+
+.solicitudes-listado-info span {
+  color: #AAAAAA;
+}
+
+.solicitudes-listado-info strong {
+  color: #FFFFFF;
+}
+
+.solicitudes-listado-delete-all-button {
+  padding: 8px 16px;
+  background: #FF6B6B;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+  transition: background 0.3s;
+}
+
+.solicitudes-listado-delete-all-button:hover {
+  background: #FF5252;
+}
+
+.solicitudes-listado-pagination {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pagination-btn {
+  padding: 8px 12px;
+  background: #3C4654;
+  color: #FFFFFF;
+  border: 1px solid #4A5568;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: #4A5568;
+  border-color: #5A6578;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  color: #AAAAAA;
+  font-size: 12px;
+}
+
+.pagination-info strong {
+  color: #FFFFFF;
+}

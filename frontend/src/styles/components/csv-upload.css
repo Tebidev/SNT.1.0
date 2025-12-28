@@ -1,0 +1,217 @@
+/* CSV Upload Component Styles */
+
+.csv-upload-section {
+  width: 100%;
+  padding: 1rem;
+  background-color: #1C2430;
+  flex-shrink: 0;
+}
+
+.csv-upload-card {
+  background-color: #2A3442;
+  border: 1px solid #3C4654;
+  border-radius: 6px;
+  padding: 1rem 1.5rem;
+  width: 100%;
+}
+
+.csv-upload-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.csv-upload-title-group {
+  flex: 0 0 auto;
+}
+
+.csv-upload-title {
+  margin: 0;
+  color: #FFFFFF;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.csv-upload-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 0 0 auto;
+}
+
+.csv-upload-label {
+  position: relative;
+  cursor: pointer;
+  margin: 0;
+}
+
+.csv-upload-input {
+  display: none;
+}
+
+.csv-upload-button {
+  display: inline-block;
+  background-color: #3C4654;
+  color: #FFFFFF;
+  padding: 0.65rem 1.25rem;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: var(--font-size-md);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #4C5664;
+  white-space: nowrap;
+}
+
+.csv-upload-button:hover {
+  background-color: #4C5664;
+  border-color: #5C6674;
+}
+
+.csv-upload-input:disabled + .csv-upload-button {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.csv-upload-submit-btn {
+  padding: 0.65rem 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: var(--font-size-md);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.csv-upload-submit-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.csv-upload-submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.csv-upload-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+  font-size: var(--font-size-md);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.csv-upload-error {
+  background-color: #3C1F1F;
+  color: #FF8A8A;
+  border: 1px solid #5C2F2F;
+}
+
+.csv-upload-error > div {
+  margin-bottom: 0.5rem;
+}
+
+.csv-upload-error > div:last-child {
+  margin-bottom: 0;
+}
+
+.csv-upload-success {
+  background-color: #1F3C2F;
+  color: #8AFF8A;
+  border: 1px solid #2F5C3F;
+}
+
+.csv-upload-warning {
+  background-color: #3C2F1F;
+  color: #FFB84D;
+  border: 1px solid #5C4A2F;
+}
+
+.csv-upload-warning > div {
+  margin-bottom: 0.5rem;
+}
+
+.csv-upload-warning > div:last-child {
+  margin-bottom: 0;
+}
+
+.csv-upload-info-message {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  background-color: #1C3A4C;
+  color: #8ACFFF;
+  border: 1px solid #2F5C7F;
+  border-radius: 4px;
+  font-size: var(--font-size-md);
+  font-weight: 500;
+}
+
+.csv-upload-preview {
+  background-color: #1C2430;
+  padding: 1rem;
+  border-radius: 4px;
+  border: 1px solid #3C4654;
+  margin-top: 1rem;
+}
+
+.csv-upload-preview-title {
+  margin: 0 0 1rem 0;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.csv-upload-table-wrapper {
+  overflow-x: auto;
+  max-height: 250px;
+  overflow-y: auto;
+  border: 1px solid #3C4654;
+  border-radius: 4px;
+}
+
+.csv-upload-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm-2);
+  background-color: #1C2430;
+}
+
+.csv-upload-table th {
+  background-color: #2A3442;
+  color: #FFFFFF;
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid #3C4654;
+  position: sticky;
+  top: 0;
+  white-space: nowrap;
+}
+
+.csv-upload-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #3C4654;
+  color: #A8B2BE;
+  word-break: break-word;
+  max-width: 200px;
+}
+
+.csv-upload-table tbody tr:hover {
+  background-color: #2A3442;
+}
+
+@media (max-width: 768px) {
+  .csv-upload-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .csv-upload-controls {
+    width: 100%;
+  }
+}

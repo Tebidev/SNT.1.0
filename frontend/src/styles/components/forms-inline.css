@@ -1,0 +1,58 @@
+.solicitudes-error-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.solicitudes-exit-button {
+  padding: 0.5rem 1rem;
+  background-color: #FF6B6B;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  white-space: nowrap;
+  margin-left: 1rem;
+  transition: background-color 0.3s;
+}
+
+.solicitudes-exit-button:hover {
+  background-color: #FF5252;
+}
+
+.solicitudes-error-row-line {
+  font-weight: bold;
+  background-color: #3A2A2A;
+}
+
+.solicitudes-error-row-content {
+  background-color: #3A2A2A;
+}
+
+.solicitudes-error-field {
+  color: #FF8A8A;
+  font-weight: bold;
+}
+
+.solicitudes-error-value {
+  color: #FFB3B3;
+  margin-left: 1rem;
+}
+
+.solicitudes-delete-all-button {
+  margin-left: 2rem;
+  padding: 0.4rem 0.8rem;
+  background-color: #FF6B6B;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: var(--font-size-md);
+  transition: background-color 0.3s;
+}
+
+.solicitudes-delete-all-button:hover {
+  background-color: #FF5252;
+}

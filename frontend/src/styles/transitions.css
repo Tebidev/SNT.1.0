@@ -1,0 +1,31 @@
+/* Transiciones de página */
+.page-transition {
+  animation: pageExit 0.3s ease-in-out forwards;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-transition.page-enter {
+  animation: pageEnter 0.4s ease-in-out forwards;
+}
+
+@keyframes pageExit {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

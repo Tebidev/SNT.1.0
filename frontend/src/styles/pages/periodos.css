@@ -1,0 +1,427 @@
+.periodos-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #1C2430;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.periodos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background-color: #2A3442;
+  border-bottom: 1px solid #3C4654;
+}
+
+.periodos-title {
+  margin: 0;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.btn-crear-periodo {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-crear-periodo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-crear-periodo:active {
+  transform: translateY(0);
+}
+
+/* Mensajes de estado */
+.periodos-success-message {
+  margin: 1rem 2rem 0;
+  padding: 0.75rem 1rem;
+  background-color: #1C3A2A;
+  border-left: 4px solid #10B981;
+  color: #6EE7B7;
+  border-radius: 4px;
+  font-size: var(--font-size-sm);
+}
+
+.periodos-error-message {
+  margin: 1rem 2rem 0;
+  padding: 0.75rem 1rem;
+  background-color: #3A1C1C;
+  border-left: 4px solid #EF4444;
+  color: #FCA5A5;
+  border-radius: 4px;
+  font-size: var(--font-size-sm);
+}
+
+/* Formulario */
+.periodos-form-container {
+  padding: 1.5rem 2rem;
+  background-color: #242E3B;
+  border-bottom: 1px solid #3C4654;
+}
+
+.periodos-form {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.form-input {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #3C4654;
+  border-radius: 6px;
+  background-color: #2A3442;
+  color: #FFFFFF;
+  font-size: var(--font-size-sm);
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-input::placeholder {
+  color: #6B7280;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.btn-submit {
+  padding: 0.6rem 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Estados de carga y vacío */
+.periodos-loading,
+.periodos-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  font-size: var(--font-size-base);
+  color: #6B7280;
+}
+
+.periodos-loading {
+  color: #8ACFFF;
+}
+
+/* Contenedor de lista */
+.periodos-list-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem 2rem;
+}
+
+.periodos-filter-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #3C4654;
+  gap: 2rem;
+}
+
+.periodos-count {
+  font-size: var(--font-size-sm);
+  color: #D1D5DB;
+  white-space: nowrap;
+}
+
+.periodos-count strong {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.periodos-year-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.periodos-year-filter label {
+  color: #FFFFFF;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.year-select {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #3C4654;
+  border-radius: 6px;
+  background-color: #2A3442;
+  color: #FFFFFF;
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.year-select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.year-select option {
+  background-color: #2A3442;
+  color: #FFFFFF;
+}
+
+/* Grid de tarjetas */
+.periodos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.periodo-mes-card {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* card-base proporciona todos los estilos base, hover y selected globales */
+.card-base.periodo-mes-card {
+  border-top: 4px solid var(--mes-color, #667eea);
+}
+
+.card-base.periodo-mes-card.activo {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
+}
+
+.card-base.periodo-mes-card.activo:hover {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%);
+  border-color: var(--mes-color);
+  border-top-color: var(--mes-color);
+}
+
+.card-base.periodo-mes-card.selected {
+  border-color: var(--mes-color);
+  border-top-color: var(--mes-color);
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(118, 75, 162, 0.2) 100%);
+  box-shadow: 0 0 0 2px var(--mes-color), 0 12px 24px rgba(102, 126, 234, 0.2);
+}
+
+.card-base.periodo-mes-card.inactivo {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.card-base.periodo-mes-card.inactivo:hover {
+  transform: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border-color: var(--border);
+}
+
+.card-base.periodo-mes-card.inactivo .mes-header {
+  background-color: #4a5568 !important;
+  color: #9CA3AF;
+}
+
+.card-base.periodo-mes-card.inactivo .mes-dias {
+  color: #6B7280;
+}
+
+.mes-header {
+  padding: 0.75rem;
+  color: white;
+  font-weight: 700;
+  font-size: var(--font-size-sm);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.mes-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.25rem 1rem;
+  background-color: #242E3B;
+}
+
+.mes-dias {
+  font-size: var(--font-size-7xl);
+  font-weight: 700;
+  color: #E5E7EB;
+  line-height: 1;
+}
+
+.mes-periodo-badge {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  background-color: var(--mes-color);
+  color: white;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.periodo-card-actions {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #3C4654;
+  background-color: rgba(255, 255, 255, 0.01);
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-delete {
+  flex: 1;
+  padding: 0.5rem;
+  background-color: #3A1C1C;
+  color: #FCA5A5;
+  border: 1px solid #6B2C2C;
+  border-radius: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-delete:hover {
+  background-color: #4A2C2C;
+  border-color: #EF4444;
+  color: #FFFFFF;
+}
+
+/* Scrollbar personalizado */
+.periodos-list-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.periodos-list-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.periodos-list-container::-webkit-scrollbar-thumb {
+  background: #3B82F6;
+  border-radius: 4px;
+}
+
+.periodos-list-container::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+/* Responsivo */
+@media (max-width: 1200px) {
+  .periodos-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+  }
+
+  .periodo-mes-card {
+    min-height: 160px;
+  }
+
+  .mes-dias {
+    font-size: var(--font-size-6xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .periodos-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .periodos-filter-section {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .year-select {
+    width: 100%;
+  }
+
+  .periodos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .periodo-mes-card {
+    min-height: 140px;
+  }
+
+  .mes-dias {
+    font-size: var(--font-size-4xl-lg);
+  }
+
+  .mes-header {
+    font-size: var(--font-size-sm);
+  }
+
+  .periodos-list-container {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .periodos-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 0.75rem;
+  }
+
+  .periodo-mes-card {
+    min-height: 120px;
+  }
+
+  .mes-dias {
+    font-size: var(--font-size-4xl);
+  }
+}

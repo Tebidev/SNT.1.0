@@ -1,0 +1,397 @@
+/* ========================================
+   GRÁFICO INDICADORES - CARTESIANO REAL
+   ======================================== */
+
+.grafico-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 0;
+  height: 100%;
+}
+
+.grafico-header {
+  padding: 0 0 12px 0;
+  border-bottom: none;
+}
+
+.grafico-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px 0;
+}
+
+.grafico-header p {
+  font-size: 12px;
+  color: #8899aa;
+  margin: 0;
+}
+
+/* ========================================
+   LÍNEA DE TENDENCIA MINI
+   ======================================== */
+
+.grafico-linea-mini {
+  height: 60px;
+  background: linear-gradient(to bottom, rgba(59, 130, 246, 0.1), transparent);
+  border-radius: 4px;
+  margin: 12px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.linea-tendencia-mini {
+  width: 100%;
+  height: 100%;
+}
+
+/* ========================================
+   SECCIÓN DE PROGRESO
+   ======================================== */
+
+.grafico-progreso-section {
+  padding: 12px;
+  background-color: rgba(26, 35, 50, 0.5);
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.progreso-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.progreso-label {
+  color: #8899aa;
+}
+
+.progreso-valor {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.progreso-bar-container {
+  width: 100%;
+  height: 8px;
+  background-color: rgba(59, 130, 246, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.progreso-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progreso-max {
+  font-size: 11px;
+  color: #8899aa;
+  text-align: right;
+}
+
+/* ========================================
+   WRAPPER PRINCIPAL
+   ======================================== */
+
+.grafico-wrapper {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  margin-top: 12px;
+  height: 100%;
+}
+
+/* ========================================
+   SISTEMA CARTESIANO CON CSS GRID
+   ======================================== */
+
+.grafico-cartesiano {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: 1fr auto;
+  gap: 0;
+  min-height: 0;
+  flex: 1;
+  height: 100%;
+  background-color: #1a2332;
+  border: 1px solid #3C4654;
+  border-radius: 6px;
+  padding: 12px;
+  position: relative;
+}
+
+.grafico-cartesiano::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(120, 140, 160, 0.4) 1px,
+    transparent 1px,
+    transparent 20px
+  ), repeating-linear-gradient(
+    90deg,
+    rgba(120, 140, 160, 0.4) 1px,
+    transparent 1px,
+    transparent 20px
+  );
+  background-size: 20px 20px;
+  background-position: 12px 12px;
+  background-repeat: repeat;
+  border-radius: 5px;
+  z-index: 0;
+}
+
+.grafico-cartesiano > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ========================================
+   EJE Y (VALORES NUMÉRICOS)
+   ======================================== */
+
+.eje-y {
+  width: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-right: 8px;
+  border-right: 2px solid rgba(136, 153, 170, 0.3);
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.eje-y-valor {
+  font-size: 13px;
+  color: #8899aa;
+  font-weight: 500;
+  height: 0;
+  display: flex;
+  align-items: center;
+}
+
+/* ========================================
+   PLOT AREA (ÁREA DE GRÁFICO)
+   ======================================== */
+
+.plot-area {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  min-height: 0;
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+/* ========================================
+   ÁREA DE BARRAS (CARTESIANO)
+   ======================================== */
+
+.grafico-chart {
+  flex: 1;
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+  padding: 0;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* ========================================
+   GRUPO DE BARRA (UNA CATEGORÍA)
+   ======================================== */
+
+.barra-grupo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+/* ========================================
+   CONTENEDOR DE LA BARRA
+   ======================================== */
+
+.barra-contenedor {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 4px;
+  min-height: 0;
+  flex: 1;
+  width: 100%;
+}
+
+/* ========================================
+   BARRA INDIVIDUAL
+   ======================================== */
+
+.barra {
+  width: 100%;
+  min-height: 2px;
+  position: relative;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-radius: 2px 2px 0 0;
+}
+
+.barra:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+/* ========================================
+   VALOR DE LA BARRA (NÚMERO)
+   ======================================== */
+
+.barra-valor {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: clamp(10px, 1.2vw, 14px);
+  font-weight: 600;
+  color: var(--color-indicador, #0080FF);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 10;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* ========================================
+   EJE X (CATEGORÍAS)
+   ======================================== */
+
+.grid-spacer {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.eje-x-container {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  gap: 0;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: stretch;
+  padding: 4px 0 0 0;
+}
+
+.eje-x-label {
+  font-size: clamp(9px, 1vw, 11px);
+  color: #8899aa;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 2px;
+  flex: 1;
+}
+
+/* ========================================
+   ESTADOS DE CARGA Y ERROR
+   ======================================== */
+
+.grafico-loading,
+.grafico-error {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  font-size: 14px;
+  color: #8899aa;
+  text-align: center;
+}
+
+.grafico-error {
+  color: #ff6b6b;
+}
+
+.sin-datos-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(120, 140, 160, 0.12) 1px,
+    transparent 1px,
+    transparent 20px
+  ), repeating-linear-gradient(
+    90deg,
+    rgba(120, 140, 160, 0.12) 1px,
+    transparent 1px,
+    transparent 20px
+  );
+  background-size: 100% 20px, 20px 100%;
+  background-position: 0 0, 0 0;
+  background-repeat: repeat;
+  border-radius: 4px;
+  min-height: 300px;
+}
+
+.sin-datos {
+  font-size: 14px;
+  color: #8899aa;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 768px) {
+  .eje-y {
+    width: 40px;
+    font-size: 11px;
+  }
+
+  .barra-valor {
+    font-size: clamp(8px, 1.5vw, 12px);
+  }
+
+  .eje-x-label {
+    font-size: clamp(8px, 1.2vw, 10px);
+  }
+}
+
+@media (max-width: 480px) {
+  .eje-y {
+    width: 35px;
+    font-size: 10px;
+  }
+
+  .barra-valor {
+    font-size: 10px;
+  }
+
+  .eje-x-label {
+    font-size: 8px;
+  }
+
+  .grafico-cartesiano {
+    gap: 4px;
+    padding: 8px;
+  }
+}

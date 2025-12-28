@@ -1,0 +1,262 @@
+:root {
+  /* Paleta de colores oscuros profesionales */
+  --color-darkest: #1C2430;
+  --color-dark: #2A3442;
+  --color-medium: #3C4654;
+  --color-light: #556273;
+  --color-lighter: #AAB4C2;
+  
+  /* Colores semánticos */
+  --primary-color: #3B82F6;
+  --secondary-color: #556273;
+  --background: #1C2430;
+  --surface: #2A3442;
+  --surface-alt: #3C4654;
+  --text-primary: #F3F4F6;
+  --text-secondary: #D1D5DB;
+  --border: #3C4654;
+  --success: #10B981;
+  --error: #EF4444;
+  --warning: #F59E0B;
+  --info: #3B82F6;
+
+  /* Tamaños de fuente globales */
+  --font-size-xs: 0.55rem;
+  --font-size-xxs: 0.6rem;
+  --font-size-2xs: 0.65rem;
+  --font-size-sm: 0.7rem;
+  --font-size-sm-2: 0.75rem;
+  --font-size-base: 0.8rem;
+  --font-size-md: 0.85rem;
+  --font-size-lg: 0.9rem;
+  --font-size-lg-2: 0.95rem;
+  --font-size-xl: 1rem;
+  --font-size-2xl: 1.1rem;
+  --font-size-3xl: 1.2rem;
+  --font-size-4xl: 1.5rem;
+  --font-size-4xl-lg: 1.75rem;
+  --font-size-5xl: 1.8rem;
+  --font-size-6xl: 2rem;
+  --font-size-7xl: 2.5rem;
+  --font-size-px-16: 16px;
+  --font-size-px-24: 24px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1 {
+  font-size: var(--font-size-5xl);
+}
+
+h2 {
+  font-size: var(--font-size-4xl);
+}
+
+h3 {
+  font-size: var(--font-size-3xl);
+}
+
+h4 {
+  font-size: var(--font-size-2xl);
+}
+
+h5 {
+  font-size: var(--font-size-xl);
+}
+
+h6 {
+  font-size: var(--font-size-lg-2);
+}
+
+p {
+  font-size: var(--font-size-lg);
+}
+
+label {
+  font-size: var(--font-size-md);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+scrollbar-width: thin;
+scrollbar-color: var(--color-light) var(--surface);
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-lighter);
+}
+
+/* ===========================
+   ESTILOS GLOBALES DE CARDS
+   =========================== */
+
+/* Card Base - Estilo coherente para todas las cards */
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Pseudo-elemento para efecto de brillo elegante */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  transition: left 0.5s ease;
+  pointer-events: none;
+}
+
+/* Hover - Elegante pero llamativo */
+.card:hover {
+  background-color: var(--surface-alt);
+  border-color: var(--primary-color);
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Efecto de brillo en hover */
+.card:hover::before {
+  left: 100%;
+}
+
+/* Card Seleccionada/Activa */
+.card.selected,
+.card.active {
+  background-color: rgba(59, 130, 246, 0.08);
+  border-color: var(--primary-color);
+  box-shadow: 
+    0 0 0 1px var(--primary-color),
+    0 8px 24px rgba(59, 130, 246, 0.2);
+}
+
+/* Icono de selección en esquina superior derecha */
+.card.selected::after,
+.card.active::after {
+  content: '★';
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  color: var(--primary-color);
+  font-size: var(--font-size-2xl);
+  animation: scaleIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animación de escala para el ícono */
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Card deshabilitada */
+.card.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Card con estado de carga */
+.card.loading {
+  opacity: 0.7;
+}
+
+/* Variante mínima (sin padding extra) */
+.card.minimal {
+  padding: 1rem;
+}
+
+/* Variante grande */
+.card.lg {
+  padding: 2rem;
+}
+
+/* Card interactiva con botones */
+.card.interactive {
+  position: relative;
+}
+
+/* Efecto en cards con enlaces */
+.card-link {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+/* Responsive - Reducir padding en móvil */
+@media (max-width: 768px) {
+  .card {
+    padding: 1rem;
+  }
+
+  .card.lg {
+    padding: 1.5rem;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+  }
+}

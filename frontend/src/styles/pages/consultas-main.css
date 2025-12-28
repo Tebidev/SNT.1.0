@@ -1,0 +1,197 @@
+/* Estilos para ConsultasMain - Contenedor con sidebar */
+
+.consultas-main-container {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  background-color: #1C2430;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.consultas-main-sidebar {
+  background-color: #3C4654;
+  color: #FFFFFF;
+  padding: 1.5rem 0;
+  width: 120px;
+  overflow-y: auto;
+  transition: all 0.3s ease;
+  border-right: 1px solid #2A3442;
+  flex-shrink: 0;
+}
+
+.consultas-main-sidebar-title {
+  padding: 0 20px 20px 20px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+  border-bottom: 1px solid #3F5F7F;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: none; /* Ocultar título para mantener consistencia */
+}
+
+.consultas-main-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.consultas-main-nav-item {
+  padding: 0;
+  margin: 0;
+}
+
+.consultas-main-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 0.75rem;
+  color: #B0B8C4;
+  background: none;
+  border: none;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+  font-size: var(--font-size-2xs);
+  text-transform: uppercase;
+  font-weight: 600;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.consultas-main-nav-link:hover {
+  background-color: #4A5568;
+  border-left-color: #3B82F6;
+  color: #FFFFFF;
+}
+
+.consultas-main-nav-link.active {
+  background-color: #4A5568;
+  border-left-color: #3B82F6;
+  color: #FFFFFF;
+}
+
+.consultas-main-nav-icon {
+  display: none; /* Ocultar iconos para mantener consistencia */
+}
+
+.consultas-main-content {
+  flex: 1;
+  height: 100%;
+  width: 100%;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  scrollbar-width: thin;
+}
+
+/* Scrollbars personalizadas */
+.consultas-main-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.consultas-main-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.consultas-main-sidebar::-webkit-scrollbar-thumb {
+  background: #3B82F6;
+  border-radius: 3px;
+}
+
+.consultas-main-sidebar::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+.consultas-main-content::-webkit-scrollbar {
+  width: 10px;
+}
+
+.consultas-main-content::-webkit-scrollbar-track {
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 4px;
+}
+
+.consultas-main-content::-webkit-scrollbar-thumb {
+  background: #3B82F6;
+  border-radius: 5px;
+}
+
+.consultas-main-content::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
+
+/* Firefox */
+.consultas-main-sidebar,
+.consultas-main-content {
+  scrollbar-color: #3B82F6 transparent;
+  scrollbar-width: thin;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .consultas-main-sidebar {
+    width: 120px;
+  }
+
+  .consultas-main-nav-link {
+    padding: 0.75rem;
+    font-size: var(--font-size-2xs);
+  }
+}
+
+@media (max-width: 768px) {
+  .consultas-main-container {
+    flex-direction: column;
+  }
+
+  .consultas-main-sidebar {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #2A3442;
+    padding: 0;
+  }
+
+  .consultas-main-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+  }
+
+  .consultas-main-nav-item {
+    flex: 1;
+  }
+
+  .consultas-main-nav-link {
+    padding: 0.75rem;
+    border-left: none;
+    border-bottom: 3px solid transparent;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .consultas-main-nav-link:hover {
+    border-bottom-color: #3B82F6;
+    border-left: none;
+  }
+
+  .consultas-main-nav-link.active {
+    border-bottom-color: #3B82F6;
+    border-left: none;
+  }
+
+  .consultas-main-content {
+    height: auto;
+    min-height: calc(100vh - 60px);
+  }
+}
